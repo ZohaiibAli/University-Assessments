@@ -1,0 +1,78 @@
+Lab Session 08
+Open Ended Lab
+
+OBJECTIVE
+The objective of this lab is to evaluate students’ understanding and practical skills developed during the previous seven lab sessions.
+Students will apply concepts such as software documentation, UML modeling, design principles, design patterns, and user interface prototyping to analyze and design a small software system.
+The lab allows students to creatively apply the knowledge gained in earlier labs to a problem of their choice.
+
+EVALUATION METHOD
+Students will be evaluated through open-ended problem-solving tasks.
+Each student will select a small software system of their choice and perform basic design and documentation activities using the tools and techniques learned in previous lab sessions.
+Evaluation will be carried out using the OEL rubrics (5 marks) where each criterion will be assessed as Achieved (1) or Not Achieved (0).
+
+TASKS
+
+System Selection
+Students will select any small software system of their choice with at least one user and a few basic features.
+
+Task 1 – Software Description
+Write a short description of the selected system using LaTeX. The description should include:
+  • System name
+  • Purpose of the system
+  • Main features of the system
+  • Types of users (if applicable)
+
+Task 2 – UML Modeling
+Create two UML diagram for the selected system using any diagramming tool.
+Students may choose any one of the following diagrams:
+  • Use Case Diagram
+  • Class Diagram
+  • Sequence Diagram
+  • Collaboration Diagram
+The diagram should clearly represent the structure or interaction of the system.
+
+Task 3 – User Interface Prototype
+Design a basic user interface prototype of the system using Figma. The prototype should include at least two screens, such as:
+  • Login or Home screen
+  • Main feature screen (e.g., task list, booking page, quiz page, etc.)
+The design should follow basic UI design principles.
+
+Task 4 – Design Concept Identification
+Identify one design principle or design pattern (e.g., Singleton, Observer, or Facade) that could be applied in the selected system and briefly explain its possible use.
+
+
+==================================================
+NED University of Engineering & Technology
+Department of Software Engineering
+OEL RUBRICS
+Course Code and Title
+==================================================
+
+Criterion 1: System description is clearly written using LaTeX including system purpose and features
+  Achieved (1): Student successfully prepares the system description using LaTeX and includes key details such as purpose and features
+  Not Achieved (0): Student does not prepare the description in LaTeX or the description is incomplete
+  Marks: 1
+
+Criterion 2: UML diagram correctly represents the selected system
+  Achieved (1): Student creates a correct UML diagram (Use Case / Class / Sequence) representing the system functionality
+  Not Achieved (0): Diagram is missing, incorrect, or does not represent the system properly
+  Marks: 1
+
+Criterion 3: User Interface prototype designed using Figma
+  Achieved (1): Student designs at least two UI screens in Figma demonstrating the main functionality of the system
+  Not Achieved (0): UI prototype is missing or fewer than two screens are designed
+  Marks: 1
+
+Criterion 4: Identification of design principle or design pattern
+  Achieved (1): Student correctly identifies and briefly explains a suitable design principle or design pattern for the system
+  Not Achieved (0): Design principle or pattern is missing or incorrectly explained
+  Marks: 1
+
+Criterion 5: Overall understanding and integration of concepts from previous labs
+  Achieved (1): Student demonstrates clear understanding and integrates concepts learned in previous lab sessions
+  Not Achieved (0): Student shows weak understanding or fails to integrate previous lab concepts
+  Marks: 1
+
+Weighted CLO Score:
+Remarks and Signature:

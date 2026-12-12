@@ -1,0 +1,98 @@
+==================================================
+Scenario (Even Roll No)
+==================================================
+
+1. A small expense tracker website allows users to:
+  • Add expenses
+  • View balance
+  • Categorize spending
+
+The software team identified:
+  • Large methods with poor readability
+  • Duplicate validation logic
+  • SonarQube reports code smells
+  • GitHub merge conflicts occur frequently
+  • No sprint/task tracking exists
+  • The system is not available online for testing
+
+TASK
+Prepare a short engineering report in LaTeX and perform the following:
+
+1. UML & Design Analysis
+  • Draw ONE UML Class Diagram.
+  • Identify ONE SOLID/design issue.
+  • Suggest ONE suitable design pattern.
+
+2. Code & SonarQube Analysis
+Write/improve code for ONE feature:
+  • Add Expense
+  • Balance Calculation
+  • Category Validation
+Then:
+  • Identify ONE SonarQube issue/code smell.
+  • Explain how maintainability can be improved.
+
+3. Trello Sprint Planning
+Create:
+  • THREE Trello cards/tasks
+  • ONE checklist
+  • Labels/priorities
+Add screenshots/evidence in the LaTeX report.
+
+4. GitHub Collaboration
+Explain:
+  • ONE GitHub workflow issue
+  • Importance of commits/branches
+
+5. Manual Testing
+Write TWO manual test cases in table format.
+
+
+==================================================
+Scenario (Odd Roll No)
+==================================================
+
+2. A mini quiz website allows users to:
+  • Attempt quizzes
+  • Submit answers
+  • View scores
+
+The software team identified:
+  • Validation logic is duplicated
+  • Result calculation code is difficult to maintain
+  • SonarQube reports high complexity and duplication
+  • GitHub conflicts occur regularly
+  • No sprint/task planning exists
+  • The website is not deployed for client testing
+
+TASK
+Prepare a short engineering report in LaTeX and perform the following:
+
+1. UML & Design Analysis
+  • Draw ONE UML Class Diagram.
+  • Identify ONE SOLID/design issue.
+  • Suggest ONE suitable design pattern.
+
+2. Code & SonarQube Analysis
+Write/improve code for ONE feature:
+  • Quiz Submission
+  • Score Calculation
+  • Answer Validation
+Then:
+  • Identify ONE SonarQube issue/code smell.
+  • Explain how the issue can be resolved.
+
+3. Trello Sprint Planning
+Create:
+  • THREE Trello cards/tasks
+  • ONE checklist
+  • Labels/priorities
+Add screenshots/evidence in the LaTeX report.
+
+4. GitHub Collaboration
+Explain:
+  • ONE GitHub collaboration issue
+  • Importance of branches/version control
+
+5. Manual Testing
+Write TWO manual test cases in table format.
