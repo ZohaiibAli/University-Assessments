@@ -1,0 +1,80 @@
+==================================================
+PAPER 1
+==================================================
+
+Question 1 – RIP Version 2: Branch Office Network
+
+A company operates three offices: a Head Office, a Regional Office, and a Branch Office.
+Each office has its own local area network consisting of a switch and two PCs.
+The Head Office is connected to router R1, the Regional Office to router R2, and the Branch Office to router R3.
+The three routers are interconnected in a linear arrangement, where R1 is connected to R2 and R2 is connected to R3.
+The network administrator has assigned the network address 172.16.10.0/24 to the Head Office LAN, 172.16.20.0/24 to the Regional Office LAN, and 172.16.30.0/24 to the Branch Office LAN.
+The connection between R1 and R2 uses the network address 192.168.10.0/30, while the connection between R2 and R3 uses 192.168.20.0/30.
+As the network administrator, configure the network using RIP Version 2 so that all three offices can communicate with one another.
+Verify the routing tables on all routers and test connectivity between PCs located in different offices.
+
+
+Question 2 – VLAN Configuration
+
+A university wants to organize its computer network by separating the Administration, Faculty, and Student Labs departments into different VLANs.
+The network consists of two switches, S1 and S2, with three PCs connected to each switch.
+Each switch has one PC belonging to the Administration department, one PC belonging to the Faculty department, and one PC belonging to the Student Labs department.
+Both switches must support all three departments, and a trunk connection must be established between S1 and S2 to carry traffic for the different VLANs.
+The network administrator has assigned 192.168.10.0/24 to the Administration department (VLAN 10), 192.168.20.0/24 to the Faculty department (VLAN 20), and 192.168.30.0/24 to the Student Labs department (VLAN 30).
+Configure the VLANs on both switches, assign the appropriate switch ports to each VLAN, and establish trunking between the switches.
+Verify VLAN membership and test connectivity between PCs belonging to the same VLAN across the two switches.
+
+
+==================================================
+PAPER 2
+==================================================
+
+Question 1 – OSPF Single-Area Configuration
+
+A company operates three offices, each having its own local area network consisting of one switch and two PCs.
+Office 1 is connected to router R1, Office 2 to router R2, and Office 3 to router R3.
+The three routers are interconnected in a linear topology, with R1 connected to R2 and R2 connected to R3.
+The network administrator has assigned 192.168.10.0/24 to the Office 1 LAN, 192.168.20.0/24 to the Office 2 LAN, and 192.168.30.0/24 to the Office 3 LAN.
+The connection between R1 and R2 uses the network address 10.0.12.0/30, while the connection between R2 and R3 uses 10.0.23.0/30.
+As the network administrator, configure single-area OSPF using Area 0 on all three routers to enable communication between the three offices.
+Verify OSPF neighbor relationships, examine the routing tables, and test end-to-end connectivity between PCs located in different offices.
+
+
+Question 2 – PPP Authentication
+
+A bank operates a Head Office and a Branch Office, each having its own local area network consisting of one switch and two PCs.
+The Head Office LAN is connected to router R1, while the Branch Office LAN is connected to router R2.
+The two routers are interconnected through a point-to-point serial WAN link.
+The network administrator has assigned 192.168.10.0/24 to the Head Office LAN and 192.168.20.0/24 to the Branch Office LAN, while the serial connection between R1 and R2 uses the network address 10.10.10.0/30.
+To secure communication over the WAN connection, configure PPP encapsulation on the serial interfaces of both routers and implement CHAP authentication between R1 and R2.
+Verify successful PPP authentication and check the operational status of the serial connection.
+
+
+==================================================
+PAPER 3
+==================================================
+
+Question 1 – VTP Configuration
+
+A university has three departments: Administration, Faculty, and Students, each requiring a separate VLAN.
+The university network consists of three switches, S1, S2, and S3, with two PCs connected to each switch.
+S1 is configured to operate as the VTP Server, S2 as the VTP Client, and S3 in VTP Transparent mode.
+S1 is connected to both S2 and S3 through separate trunk links to allow VTP information to be exchanged across the network.
+The network administrator has assigned 172.20.10.0/24 to the Administration department (VLAN 10), 172.20.20.0/24 to the Faculty department (VLAN 20), and 172.20.30.0/24 to the Students department (VLAN 30).
+Configure the same VTP domain and password on all three switches, set the appropriate VTP mode on each switch, and create the required VLANs on the VTP Server.
+Verify whether the VLAN information is synchronized on the VTP Client and examine the VLAN configuration on the Transparent switch.
+
+
+==================================================
+PAPER 4
+==================================================
+
+Question 1 – VLAN Configuration
+
+The Software Engineering Department wants to organize its network by separating Faculty, Computer Lab 1, and Computer Lab 2 into three different VLANs.
+The department has two switches, S1 and S2, with three PCs connected to each switch.
+Each department has one PC connected to S1 and another PC connected to S2.
+The two switches are interconnected through a trunk link to carry traffic belonging to all three VLANs.
+The network administrator has assigned 10.10.10.0/24 to Faculty (VLAN 10), 10.10.20.0/24 to Computer Lab 1 (VLAN 20), and 10.10.30.0/24 to Computer Lab 2 (VLAN 30).
+Configure the required VLANs on both switches, assign the appropriate switch ports to each VLAN, and establish trunking between S1 and S2.
+Verify the VLAN configuration and test connectivity between PCs belonging to the same VLAN across the two switches.
