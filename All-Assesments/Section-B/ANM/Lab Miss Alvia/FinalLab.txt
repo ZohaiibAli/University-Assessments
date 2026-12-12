@@ -1,0 +1,6 @@
+Same for all the groups of Section B
+
+Question:
+Using the Secant Method, find the approximate root of the following nonlinear equation, with stopping criteria 10^-2 :
+
+cos(x) - x*e^x = 0
